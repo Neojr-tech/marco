@@ -1,0 +1,405 @@
+Como Criar Curtas de Animação Virais Usando o Claude (Fluxo Completo)
+https://youtu.be/4e74CFd0F1E?si=48h-X2fMa5cS-Zoe
+
+
+lha esses dois vídeos. Esse aqui é de
+0:02
+um perfil chamado Você Decide o Fim, uma
+0:05
+série em que quem assiste escolhe o que
+0:07
+acontece no próximo episódio. 180.000
+0:10
+visualizações. E esse aqui é meu, 1
+0:13
+milhão de visualizações no Instagram. Eu
+0:16
+criei esse perfil na terça-feira
+0:17
+passada. Hoje ele tem 24.000 seguidores
+0:21
+no Instagram e eu postei no TikTok
+0:23
+também. Lá já são 14.000 seguidores,
+0:26
+188.000 1 curtidas e um episódio passou
+0:29
+de 470.000
+0:31
+visualizações. Com três dias, o TikTok
+0:34
+já estava monetizado e em dois dias de
+0:37
+monetização, ele já tinha rendido 60, ou
+0:40
+seja, com cco dias de perfil eu já
+0:43
+estava recebendo. E nenhum desses vídeos
+0:45
+saiu de gerador de vídeo com IA. Não é
+0:48
+Sora, não é Veu. Cada personagem, cada
+0:51
+cenário, cada movimento de câmera foi
+0:53
+desenhado em código pelo Clodando no meu
+0:56
+computador. Neste vídeo, eu vou te
+0:58
+mostrar o fluxo completo, como o Claud
+1:01
+estuda referência, como ficou a primeira
+1:03
+versão, tudo que estava errado nela e o
+1:06
+trailer da série nova, que é onde esse
+1:07
+método chegou. Bora.
+O formato da série
+1:10
+Primeiro, o formato. É uma série curta,
+1:13
+vertical, de 1 minuto e meio, narrada em
+1:16
+segunda pessoa. Não é ele fez, é você
+1:20
+fez. Você é o estoquista de um atacadão
+1:22
+quando começa um apocalipse zumbi e
+1:25
+faltam 30 dias pro resgate. Cada vídeo é
+1:28
+um dia e no fim de cada dia a história
+1:30
+trava numa escolha. Opção um ou opção
+1:33
+dois. A maioria nos comentários decide o
+1:36
+próximo dia. Isso faz duas coisas ao
+1:38
+mesmo tempo. Enche o vídeo de comentário
+1:40
+que o algoritmo adora e faz a pessoa
+1:43
+voltar para ver se a opção dela ganhou.
+1:45
+E o mesmo vídeo vai para todas as
+1:47
+plataformas: TikTok, Instagram, YouTube
+1:50
+Shorts e Facebook. Você faz um episódio
+1:52
+só e posta nos quatro. Só que ter a
+1:55
+ideia é a parte fácil. O difícil é o
+1:58
+vídeo ter cara de série e não cara de
+2:00
+vídeo feito por IA.
+O Claude estuda a referência
+2:02
+Então, eu fiz o que eu faço com todo o
+2:04
+canal novo. Antes de criar qualquer
+2:06
+coisa, eu dei a referência pro agente
+2:08
+estudar. E aqui tem um detalhe que muda
+2:11
+tudo. Se você só fala: "Assiste esse
+2:14
+vídeo e faz igual", a Ia olha meia dúzia
+2:17
+de quadros e inventa o resto. Então eu
+2:19
+pedi outra coisa. Baixa o vídeo, tira um
+2:22
+quadro por segundo, conta os cortes,
+2:25
+mede o volume, mede o grave, mede onde
+2:27
+fica o silêncio e me devolve uma tabela.
+2:30
+a referência de um lado, o nosso
+2:32
+episódio do outro. E a tabela veio
+2:34
+assim, ele tem nove cortes em 90
+2:37
+segundos. O resto é a câmera andando. A
+2:40
+gente cortava a cada 2 3 segundos. O som
+2:43
+dele é mais baixo que o nosso e tem
+2:45
+silêncio total logo antes de cada
+2:48
+revelação. No nosso, a música não parava
+2:50
+nunca. O grave dele só aparece na hora
+2:53
+do impacto. No nosso, tinha um grave
+2:55
+ligado o tempo inteiro, então nenhum
+2:57
+susto se destacava. E o principal, no
+3:00
+vídeo dele, você aparece deitado,
+3:03
+levantando, encolhido no chão. No nosso,
+3:06
+você nunca aparecia, era só a mão.
+3:09
+Então, fica a dica. Não pede para ir a
+3:11
+fazer igual, pede a tabela. Com a tabela
+3:14
+na mão, você sabe exatamente o que mudar
+3:16
+no próximo episódio.
+A história própria e a bíblia
+3:19
+Agora, a história. A gente não copiou a
+3:22
+dele. A dele é um prédio com vazamento
+3:24
+de gás. A nossa é um atacadão com o
+3:28
+gerente, a moça do caixa que manda áudio
+3:30
+de 4 minutos que ninguém ouve, o
+3:32
+açogueiro, uma menina com lanterna de
+3:34
+brinquedo e um motoboy mordido que bate
+3:37
+no vidro de um jeito estranho. Três
+3:39
+batidas. Pausa. Três batidas. Porque
+3:42
+zumbi não sabe contar. Só que série com
+3:45
+o público votando tem um problema. O
+3:47
+público lembra de tudo. Se no dia 3 a
+3:50
+corrente ficou por dentro da porta, no
+3:52
+dia 10 ninguém pode tirar ela pelo lado
+3:55
+de fora. Alguém vai comentar. Então o
+3:58
+agente mantém Bíblia da série, um
+4:00
+arquivo com a linha do tempo de cada dia
+4:02
+onde cada personagem está e uma regra
+4:05
+nova por episódio. Regra um, não abre a
+4:08
+porta para ninguém. Regra dois, quando a
+4:11
+luz apagar, nenhum barulho. Já estamos
+4:14
+na regra 16. Antes de escrever o próximo
+4:17
+dia, ele lê a Bíblia inteira e todos os
+4:19
+episódios anteriores e procura furo.
+Como o vídeo é construído
+4:23
+E aí ele constrói. O vídeo é feito numa
+4:26
+ferramenta chamada Remoxon, que
+4:28
+transforma código em vídeo, quadro
+4:30
+[música] por quadro. Os personagens são
+4:32
+peças desenhadas: cabeça, braço, perna.
+4:36
+O agente mexe cada peça para fazer a
+4:38
+pose. A narração é a minha voz clonada.
+4:41
+Os outros personagens têm vozes próprias
+4:43
+com o nome aparecendo na tela quando
+4:45
+falam. Para andar mais rápido, ele
+4:47
+divide o episódio em duas metades e
+4:49
+coloca um agente em cada uma. Cada um
+4:52
+cuida só dos seus arquivos para um não
+4:54
+estragar o trabalho do outro. Depois vem
+4:56
+o som. Em cada cena, um barulho de
+4:59
+objeto. Passo, lanterna, corrente, porta
+5:02
+arrangendo, baixinho, mas presente. E
+5:05
+antes de me mostrar qualquer coisa, ele
+5:07
+confere. tira um quadro a cada poucos
+5:10
+segundos, monta uma folha com tudo e
+5:12
+procura tela preta, legenda cortada,
+5:15
+personagem com o rosto coberto.
+O que deu errado
+5:18
+Mas eu não vou fingir que saiu perfeito
+5:20
+de primeira, não saiu. O primeiro
+5:22
+episódio era um vídeo só com 10 dias
+5:25
+dentro. A gente aposentou esse formato.
+5:28
+Um dia por vídeo funcionou muito melhor.
+5:30
+Os primeiros episódios eram duros. Corte
+5:33
+seco atrás de corte seco, os personagens
+5:36
+pequenos longe da câmera e a música lá
+5:39
+embaixo zumbindo o tempo todo. E teve
+5:42
+furo de roteiro. Personagem aparecendo
+5:44
+num lugar onde não podia estar. Porta
+5:46
+trancada aparecendo aberta. Cada erro
+5:49
+desses virou uma regra no manual do
+5:51
+agente. Personagem ocupando quase a tela
+5:54
+toda. O protagonista aparecendo silêncio
+5:57
+antes do susto. Grave só o impacto e uma
+6:00
+checagem de continuidade antes de cada
+6:02
+roteiro. E foi aí que os números
+6:04
+viraram. O dia 4 passou de 470.000 no
+6:08
+TikTok e um episódio bateu 1 milhão no
+6:11
+Instagram.
+O trailer de A Última Casa
+6:13
+E para mostrar até onde esse método
+6:15
+chega, olha, isso é o trailer da nossa
+6:18
+série nova Trancados, a última casa.
+6:22
+Imagina que você acorda com o seu
+6:23
+cachorro latindo pra janela. Só que faz
+6:26
+3 anos que ninguém passa nessa rua. Nem
+6:29
+carro, nem, nem o moço do gás. O Torate
+6:33
+assim quando o sol tá indo embora. E o
+6:35
+sol tá indo embora.
+6:38
+Eles não são zumbis. [ofegante]
+6:42
+Zumbi não corre.
+6:44
+E hoje eles lembraram onde você mora.
+6:48
+Trancados, a última casa. Em breve.
+6:53
+Luz entrando pela janela, câmera andando
+6:55
+sem corte seco. Um cachorro latindo pra
+6:58
+janela. Silêncio antes do susto. O mesmo
+7:01
+agente, o mesmo processo. Cinco dias
+7:04
+depois do primeiro episódio.
+Não é só a série
+7:07
+E não é só a série. Esse vídeo aqui do
+7:09
+meu canal. A maneira mais fácil de
+7:11
+monetizar no YouTube quase 150.000
+7:14
+visualizações. Nesse vídeo, eu só fiz o
+7:17
+roteiro, narração, imagens e montagem. O
+7:20
+Clud fez e hoje todos os meus canais no
+7:24
+YouTube rodam com ele. Olha os ganhos de
+7:26
+um deles. Maio, junho e julho, zero.
+7:30
+Agosto, R$ 7.400.
+7:33
+Setembro R 19.600.
+7:36
+E outubro, que nem tinha terminado
+7:38
+quando eu tirei esse print, já passava
+7:39
+de 17.000. Eu não abro editor de vídeo,
+7:43
+eu escrevo o pedido e aprovo.
+O curso Império da IA
+7:46
+Agora, como você aprende isso? Eu gravei
+7:49
+o processo inteiro num curso, chama
+7:52
+Império da IA. São 20 aulas, umas 2
+7:55
+horas no total. Você monta esse agente
+7:57
+no seu computador com Windows do zero,
+7:59
+sem saber programar. Ele mesmo instala o
+8:02
+que falta. Tem uma aula só sobre clonar
+8:04
+o estilo de um vídeo de referência,
+8:06
+exatamente o que você viu aqui. Tem um
+8:08
+módulo inteiro de animação e série,
+8:10
+personagem em peças, cenário, movimento,
+8:13
+a boca mexendo e uma aula longa em que
+8:16
+eu faço um episódio de zumbi do zero até
+8:18
+postado. Vem com 76 pedidos prontos para
+8:21
+copiar e colar, um guia de erros e um
+8:24
+tutor de a 24 horas na área de membros.
+8:27
+É pagamento único de R$ 87 com 7 dias de
+8:30
+garantia. O único gasto obrigatório fora
+8:33
+isso é a assinatura do Clod aula dois. O
+8:36
+link tá na descrição e no comentário
+8:38
+fixado. Te vejo lá dentro.
