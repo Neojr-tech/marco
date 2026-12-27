@@ -1,0 +1,32 @@
+10 repositórios GRÁTIS do GitHub que geram vídeo com IA (o nº 1 tem 152 mil estrelas)
+ em 20/12/2026.
+https://youtu.be/-b-PXRC-0j0?si=Fx3ZkQN2-43YP2rT
+
+
+10 repositórios open source pra criar vídeo com IA, estrelas conferidas
+10. https://github.com/doorlessai/stickman-vid...
+9. https://github.com/zai-org/CogVideo
+8. https://github.com/Wan-Video/Wan2.2
+7. https://github.com/nexu-io/openmotion
+6. https://github.com/JuneYaooo/rea-video
+5. https://github.com/Vincentwei1021/video-sh...
+4. https://github.com/OpenMontageInc/OpenMontage
+3. https://github.com/heygen-com/hyperframes
+2. https://github.com/harry0703/MoneyPrinterT...
+1. https://github.com/Comfy-Org/ComfyUI
+
+Transcrição
+
+0:000 segundoVocê ainda paga caro para gerar vídeo?
+0:022 segundos10 repositórios gratuitos do GitHub fazem isso por você e o número um tem mais de 150.000 estrelas. Número 10,
+0:1111 segundosStickman Video Director transforma roteiro em animação de bonequinhos com quase 13.000 estrelas. Número nove. Cogí
+0:2020 segundosgera vídeo a partir de texto e imagem com mais de 13.000 estrelas. Número 8,
+0:2626 segundosOne 2.2, modelo aberto de vídeo generativo com mais de 20.000 estrelas.
+0:3333 segundosNúmero sete, Open Motion, alternativa aberta para motion design, também acima de 20.000 estrelas. Número seis, Rea
+0:4242 segundosVideo. Ele disseca qualquer vídeo cena por cena para você recriar o estilo.
+0:4848 segundosNúmero cinco, Víde Shotcraft. Promos cinematográficos editáveis com 28.000 estrelas. Número quatro, Open Montage.
+0:5757 segundosAgentes de inteligência artificial que criam e editam o vídeo inteiro com quase 90.000 estrelas. Número três, Hyper
+1:061 minuto e 6 segundosFrames, editor de vídeo com inteligência artificial acima de 110.000 estrelas.
+1:121 minuto e 12 segundosNúmero dois, Money Printer Turbo. Um tema entra, um vídeo curto sai pronto.
+1:181 minuto e 18 segundosQuase 150.000 estrelas. Número um, Comfy UI, o rei dos fluxos visuais de geração
+1:261 minuto e 26 segundoscom mais de 152.000 estrelas. Qual desses você testaria primeiro? Comenta aí e segue o canal para mais ferramentas gratuitas. Yeah.
