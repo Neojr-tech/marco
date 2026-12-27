@@ -1,0 +1,105 @@
+Crie vídeos de Stickman LONGOS, GRÁTIS e ILIMITADOS com IA
+https://youtu.be/cIh8-CQix1A?si=vc0RzkXGkHVFY2XN
+21 de ago. de 2026
+
+Crie vídeos longos, gratuitos e ilimitados de bonecos palito com IA
+
+Neste vídeo, mostrarei como criar vídeos longos, gratuitos e ilimitados de bonecos palito usando inteligência artificial, desde a ideia inicial até a publicação do vídeo no YouTube.
+
+Criaremos o roteiro, geraremos a narração, organizaremos todas as cenas, criaremos as imagens, as animaremos e, finalmente, juntaremos tudo em um editor de vídeo.
+
+O QUE VOCÊ APRENDERÁ
+
+• Como criar vídeos longos de bonecos palito com IA.
+
+• Como gerar imagens e animações com IA.
+
+• Como organizar as cenas de um vídeo longo.
+
+• Como criar a narração com inteligência artificial.
+
+• Como editar o resultado final para o YouTube.
+
+• Como realizar todo o processo usando ferramentas gratuitas.
+
+FERRAMENTAS UTILIZADAS — GRATUITAS
+
+🤖 Meta AI: https://alpha.meta.ai/
+🎙️ ElevenLabs: https://elevenlabs.io/
+🎧 MiniMax Audio: https://www.minimax.io/audio
+✂️ CapCut: https://www.capcut.com/
+🎬 DaVinci Resolve:
+
+
+Transcrição
+
+
+0:000 segundoTodo este vídeo do Stickman que você está vendo na tela foi feito gratuitamente e sem limites, usando inteligência artificial, sem saber animar e sem pagar nada.
+0:099 segundosNenhuma ferramenta cara. E o melhor de tudo é que este não é apenas um estilo fácil de fazer, mas já existem...
+0:1616 segundosCanais inteiros do YouTube estão crescendo com esse tipo de animação, gerando milhares de dólares por mês sem sequer exibir o conteúdo.
+0:2525 segundosEntão, hoje vamos criar um desses vídeos do zero até que esteja completamente pronto para ser publicado no seu canal do YouTube.
+0:3434 segundosSão 23h47, você está deitado de costas com a luz do seu celular iluminando seu rosto. Você tem cerca de 15 anos.
+0:4141 segundosAbas abertas. Uma sobre como ganhar dinheiro com IIA, outra sobre uma rotina para definir o abdômen em 30 dias. Outra é
+0:4949 segundosAquele curso que você comprou na promoção há dois meses e só assistiu à introdução.
+0:5454 segundosE na sua cabeça, a mesma velha frase continua repetindo: amanhã. Amanhã vou dar tudo de mim.
+1:001 minutoMas antes de criar uma única animação, precisamos resolver a questão que pode determinar se todo esse trabalho valerá a pena ou se ninguém assistirá ao vídeo.
+1:101 minuto e 10 segundosMuito bem, pessoal. O primeiro passo não é abrir uma ferramenta de inteligência artificial. O primeiro passo é o YouTube.
+1:171 minuto e 17 segundosPorque esse é o erro mais comum. As pessoas se empolgam com uma ferramenta, criam muitas coisas e só depois descobrem que a ideia não tinha demanda.
+1:281 minuto e 28 segundosVamos fazer ao contrário.
+1:311 minuto e 31 segundosPrimeiro, vamos encontrar uma ideia validada e depois faremos o vídeo. Para este exemplo, quero criar um vídeo.
+1:381 minuto e 38 segundosEstigma no âmbito do crescimento pessoal, da produtividade e da disciplina.
+1:431 minuto e 43 segundosEntão começo a procurar canais, formatos e, principalmente, vídeos atípicos. Um vídeo atípico é aquele que teve um desempenho muito melhor.
+1:511 minuto e 51 segundosdo que o resto do canal. Isso nos ajuda a identificar ideias que as pessoas realmente querem ver. E aqui encontrei uma ótima ideia.
+1:591 minuto e 59 segundosForte. Se você é ambicioso, mas preguiçoso, por favor, assista a este vídeo. Mas não se trata de copiá-la. Primeiro, eu quero
+2:062 minutos e 6 segundosEntenda por que funciona. Muitas pessoas têm objetivos, querem melhorar suas vidas, iniciar projetos ou mudar.
+2:132 minutos e 13 segundoshábitos, mas eles constantemente adiam. Então essa ideia se conecta diretamente com um desejo e com...
+2:212 minutos e 21 segundosAo mesmo tempo, aborda um problema muito comum para meu público-alvo. Agora, encontrar uma boa ideia não é suficiente. Também...
+2:292 minutos e 29 segundosPrecisamos validar para ver se realmente funciona para nós também. Para isso, vou procurar por
+2:362 minutos e 36 segundosoutros canais, de preferência de pequeno ou médio porte, que tenham trabalhado com uma ideia semelhante dentro do meu nicho e que
+2:442 minutos e 44 segundostambém obteve bons resultados. Se vejo isso se repetir em diferentes canais, não estou mais vendo apenas um título que funcionou uma vez.
+2:532 minutos e 53 segundosDesta vez, estou percebendo um padrão, uma questão que realmente importa para o público.
+2:592 minutos e 59 segundosE quando encontrarmos essa evidência, poderemos dizer que a ideia foi validada e que vale a pena começar a produzir o vídeo. Agora que temos a ideia e o
+3:073 minutos e 7 segundosApós a validação, passamos para a Meta AI. Esta será nossa agente de produção, pois funciona como um guia que gera conteúdo a partir de...
+3:143 minutos e 14 segundosGratuito, ilimitado e em grandes quantidades. A primeira coisa que faremos é pedir à Meta AI para escrever um
+3:223 minutos e 22 segundosRoteiro original. Todas as instruções para este vídeo podem ser encontradas no servidor do Discord da Rander Effects Academy. O link do Discord está na descrição deste vídeo.
+3:293 minutos e 29 segundosVídeo. Ok, então vamos usar o conceito validado para construir nossa própria versão. Vamos clicar em enviar.
+3:363 minutos e 36 segundosRevisamos o texto e, se necessário, o aprimoramos para que soe ainda mais humano. E para a próxima parte, vou usar outra instrução que simplesmente adiciona...
+3:463 minutos e 46 segundosOs sinais emocionais e as pausas estão entre colchetes. Com isso, temos o roteiro e sua versão expressiva prontos para áudio. Agora, o que precisamos fazer é...
+3:543 minutos e 54 segundosPara gerar a locução, usaremos o 11 Labs, uma das melhores ferramentas para criar vozes altamente realistas e inteligentes.
+4:024 minutos e 2 segundosartificial. E o Level Apps tem um plano gratuito; não é ilimitado, mas inclui créditos que podemos usar para gerar nosso áudio. E se em
+4:104 minutos e 10 segundosSe em algum momento os créditos acabarem, não tem problema, pois eles também podem usar o Minimx Audio como alternativa para gerar a locução.
+4:174 minutos e 17 segundosque também é muito bom e tem um plano gratuito. Depois de terem a voz gerada, precisam saber exatamente quanto tempo ela dura, porque a partir desse momento...
+4:264 minutos e 26 segundosNa parte de áudio, vamos calcular quantas imagens nosso vídeo precisa. Em nosso sistema, cada imagem durará 5 segundos, então dividimos o tempo de duração da imagem pelo tempo de duração da imagem.
+4:354 minutos e 35 segundosDivida a duração total do áudio por cinco para determinar quantas imagens precisamos gerar. E é aí que a Meta AI entra em ação.
+4:424 minutos e 42 segundosÉ super útil novamente. Agora vou dizer ao Meta AI exatamente quanto tempo dura o áudio e pedir para ele...
+4:504 minutos e 50 segundosOrganize todo o vídeo como um produto final. Não quero apenas uma lista de ideias; quero um documento completo e organizado que me diga quantas imagens usar.
+4:584 minutos e 58 segundosPreciso saber qual parte do diálogo corresponde a cada posição e qual comando devo usar em seguida para animá-la. Como você pode ver, Meta AI
+5:065 minutos e 6 segundosEle simplesmente criou um painel de controle completo para mim. Aqui ele me informa o nome do arquivo, de qual segundo ele vai a qual segundo, e a qual parte da caixa de diálogo corresponde...
+5:155 minutos e 15 segundosEssa imagem, o estímulo visual, e também o estímulo para a animação. Isso significa que não estamos mais improvisando; já temos tudo.
+5:225 minutos e 22 segundosO projeto está organizado em um único documento, sem sequer gerar uma única imagem. Agora que o painel de controle da loja foi aprovado, vamos perguntar...
+5:315 minutos e 31 segundosA Meta AI irá gerar todas as imagens para nós. E é isso. A Meta AI começa a gerar todas as imagens seguindo esse plano exato de uma só vez. A vantagem de
+5:405 minutos e 40 segundosDessa forma, já sabemos para que serve cada imagem, quanto tempo ela deve durar e onde se encaixa no diálogo. Muito bom.
+5:475 minutos e 47 segundosJá temos todas as imagens, mas o que queremos fazer é animá-las, ou seja, transformá-las em vídeo. Para gerar todas as cenas, vamos usar o
+5:565 minutos e 56 segundosferramenta de inteligência artificial, que também é meta, mas esta se chama Vibes AI, que também é totalmente gratuita e ilimitada, ou por
+6:046 minutos e 4 segundosPelo menos ainda não cheguei ao limite; não consegui. O bom é que já incluímos um comando no storyboard para animar cada imagem. Isso nos ajuda a...
+6:126 minutos e 12 segundosPara ter controle sobre o que acontece em cada sessão de treinamento, basta selecionar a imagem correspondente, verificar a animação da cena e gerar o vídeo.
+6:236 minutos e 23 segundosE repetimos exatamente o mesmo processo com todos os outros. Como você pode ver, tudo está conectado. Arquivo, tempo,
+6:306 minutos e 30 segundosDiálogo e animação. A melhor parte é que, como o storyboard já estava pronto com blocos de 5 segundos, todas as cenas se encaixam perfeitamente desde o início.
+6:396 minutos e 39 segundosMuito melhor com a narração. Agora é hora de juntar tudo em um editor. Você pode usar o Capcode, o DaVinci Resolve ou até mesmo o [nome do programa/plataforma].
+6:476 minutos e 47 segundosO Premiere Pro já está disponível, mas o Capcode e o DaVinci não, então ainda estamos dentro de um fluxo de trabalho sem gastar muito.
+6:546 minutos e 54 segundosNem um centavo. A primeira coisa que faço é colocar a narração na linha do tempo. Depois, importo todos os clipes animados e os coloco na ordem exata.
+7:037 minutos e 3 segundosa partir do storyboard. Como cada imagem já possui um intervalo de tempo e um fragmento de diálogo atribuídos, organizar as cenas torna-se muito mais fácil. Porque
+7:127 minutos e 12 segundosAdiciono música de fundo, verifico as transições, ajusto se uma cena precisa durar um pouco mais ou um pouco menos e começo a refinar o resultado final.
+7:207 minutos e 20 segundosVídeo. E aqui realmente começa a parecer um vídeo de verdade, não apenas uma coleção de imagens aleatórias. Agora só precisamos de mais uma coisa crucial: alguém para criar a miniatura.
+7:327 minutos e 32 segundosNosso vídeo se chama "Se você é ambicioso, mas preguiçoso, assista a este vídeo". Então, não quero me repetir.
+7:397 minutos e 39 segundosExatamente igual à miniatura; quero elaborar sobre a ideia. A imagem ideal seria o nosso Stigman deitado olhando para o celular, enquanto acima dele ele tem
+7:487 minutos e 48 segundosuma bolha com tudo o que eles sonham em alcançar. E também podemos adicionar um texto que diga: "Começo amanhã". Então, geramos alguns
+7:557 minutos e 55 segundosEscolhemos a versão mais fácil de entender, e pronto. Sempre em meta IA.
+8:008 minutosAgora que temos o vídeo final e a miniatura, tudo o que resta é fazer o upload.
+8:048 minutos e 4 segundosArrastamos e soltamos o vídeo, colamos o título e, se quisermos, podemos também solicitar a meta tag, que se refere à breve descrição. Carregamos a miniatura, revisamos tudo e publicamos. E pronto!
+8:168 minutos e 16 segundosComeçamos com uma ideia validada e terminamos com um vídeo longo do Stigman, pronto para publicação. O mais valioso sobre
+8:238 minutos e 23 segundosTodo esse sistema não se resume apenas à IA criando imagens para você; trata-se de ter um fluxo de trabalho completo. A ideia, o roteiro,
+8:328 minutos e 32 segundosO áudio, o storyboard, as imagens, a animação, a edição e a publicação. Como você pode ver, praticamente todo esse processo pode ser feito.
+8:408 minutos e 40 segundosIsso pode ser feito gratuitamente, sem limites e repetidamente. E se você quiser aprender a clonar sua própria voz ou a voz de alguém...
+8:488 minutos e 48 segundosQuem quiser usar isso nos vídeos que vocês vão criar pode clicar neste vídeo que está na tela. Acreditem, é incrível. Eu até imitei a voz do Sr.
+8:578 minutos e 57 segundosFera e Messi. Obrigado por este vídeo. Por favor, curta, comente, inscreva-se e até o próximo v
