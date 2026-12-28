@@ -1,0 +1,65 @@
+Como CRIAR sua própria skill no Muse AI (do zero, sem programar)
+https://youtu.be/DO0NjeLIcAg?si=MfzeE0o2LoMsmjss
+
+8 de dez. de 2026
+No vídeo anterior eu instalei uma skill pronta do GitHub no Muse. Hoje eu crio a minha própria skill — do zero, na tela, sem programar — e provo que funciona.
+
+Uma skill é só uma pasta com um arquivo de texto chamado SKILL.md. Neste vídeo eu crio a skill "checklist-publicar", que confere se um vídeo está pronto para subir no YouTube: formato, tamanho, áudio e os 8 portões de viralidade.
+
+O QUE VOCÊ VAI APRENDER:
+O que é uma skill de verdade (pasta + SKILL.md)
+Como escolher a ideia certa para uma skill
+Como criar a pasta e escrever um SKILL.md bom
+Como testar a skill com um vídeo de verdade
+Os 5 erros que estragam uma skill antes dela nascer
+
+A SKILL CRIADA NO VÍDEO (copie o texto abaixo, salve como ~/workspace/custom-skills/checklist-publicar/SKILL.md e adapte para o seu trabalho):
+
+---
+name: checklist-publicar
+description: "Check a video file before publishing it on YouTube: format, size, audio and the 8 virality gates. Use when the user asks if a video is ready to upload or to check a video file before publishing."
+---
+
+Checklist Publicar
+
+Verificar o arquivo
+
+Run `ffprobe` on the video file and read width, height, frame rate, duration and the audio stream.
+Check the format is MP4 H.264 with AAC audio, 1920 by 1080, 30 frames per second.
+Check the file size is at most 100 megabytes for browser upload and report the exact size.
+Check the audio is present from start to finish with no silence of 2 seconds or longer.
+
+Passar no portao de viralidade
+
+Score the 8 gates from the `youtube-virality-gate` skill using the title, the thumbnail description and the first 30 seconds.
+Report the score as a number out of 8 with one fix for each failed gate.
+Never call a video ready with less than 8 out of 8.
+
+Entregar o veredito
+
+Present the result as a short table with one line per check with APROVADO or REPROVADO.
+If any check fails, say exactly what to fix and do not say the video is ready.
+Never invent numbers. Use only what `ffprobe` and the files show.
+
+Available connectors
+
+Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
+If nothing here fits, look on the web for a maintained API or MCP server and set it up with Custom Connectors and MCPs, or build a custom connector.
+
+
+Transcrição
+
+(00:00) Olha esta pasta, até ontem ela não existia. Hoje o Mus já sabe usar. Ela é uma skill que eu criei do zero neste vídeo para conferir se um vídeo está pronto para publicar no YouTube. E o melhor, criar uma skill não precisa de programação, é só escrever um arquivo de texto do jeito certo.
+(00:24) Nos dois vídeos anteriores, eu instalei uma skill pronta do GitHub. Hoje eu vou criar a minha do zero na tela, sem pular nenhum passo. Primeiro, um resumo de 30 segundos, porque tudo neste vídeo depende dele. Uma skill é uma pasta com um arquivo de texto chamado skill.m. Só isso.
+(00:50) O arquivo abre com um cabeçalho o nome da skill em letras minúsculas e a descrição, dizendo o que ela faz e quando usar. Depois vem as instruções em texto simples que o mus lê e segue. E aqui neste computador eu já tenho 30 skills instaladas, cada uma numa pastinha, cada uma com o seu skill.m dentro. Antes de escrever qualquer linha, a pergunta é: que problema esta skill resolve? A regra é simples. Uma skill boa resolve uma tarefa que se repete com passos que dá para escrever.
+(01:19) Se a tarefa muda toda vez, não vira que se é sempre igual, vira. Eu publico vídeo toda semana e antes de cada publicação, eu confiro sempre as mesmas coisas: formato, tamanho, áudio e os oito portões de viralidade. Então, a skill de hoje vai ser essa, checklist publicar. Ela confere se um vídeo tá pronto para subir no YouTube. Vamos criar.
+(01:52) Primeiro eu crio a pasta da skill dentro da pasta de skills com o nome checklist publicar. O nome tem que ser em letras minúsculas, sem espaço, com ifen no lugar do espaço. É o nome que o mus vai usar para achar a skill. Agora eu crio o arquivo skill.md dentro da pasta. É aqui que vai todo o conteúdo da skill. Repara, nenhum comando estranho, nenhum programa instalado, só criar pasta e arquivo.
+(02:17) Um bom skill.m tem quatro partes. Primeira, o cabeçalho com o nome e a descrição. A descrição é a parte mais importante do arquivo inteiro. É ela que diz ao MO quando usar a skill. Se a descrição for vaga, a skill nunca é chamada. Segunda, as instruções em passos curtos, um por linha, começando com o verbo.
+(02:40) Verifique o formato, confira o tamanho, passe nos oito portões. Terceira, o que entregar no final? Uma tabela curta com aprovado ou reprovado em cada item. Nada de texto longo. Quarta, a regra de ouro, nunca inventar números, só usar o que o comando de verificação mostrou de verdade.
+(03:05) Eu escrevi a skill inteira seguindo o modelo oficial que fica neste computador e conferi cada comando antes de salvar. Skill criada, mas será que funciona? Vamos testar com um vídeo de verdade. Eu vou rodar a skill no vídeo anterior deste canal, o da instalação do GitHub, e ver o que ela devolve. Olha o resultado.
+(03:29) Formato certo, 1920 por 1080, 30 quadros por segundo, áudio presente do início ao fim, tamanho 23 m dentro do limite de 100 e os oito portões oito de oito. O vídeo passou em tudo como tinha que ser. E tem mais um teste. Eu pedi ao M para procurar a skill nova. Ele achou pelo nome e pela descrição, sem eu precisar apontar o caminho.
+(03:52) A skill existe, funciona e o mus já sabe usar ela. Teste feito. Agora, os cinco erros que estragam uma skill antes dela nascer. Erro um, descrição vaga. Se a descrição não diz quando usar, o Muse nunca chama a skill. Erro dois, instrução comprida demais. Skill não é manual. Cada passo tem que caber numa linha, começando com o verbo. Erro três, prometer o que não dá para verificar. Se a skill diz: "Veja se o vídeo está bonito", ninguém consegue medir isso.
+(04:26) Troque por um número, formato, tamanho, duração. Erro quatro, colocar senha, token ou chave dentro da skill. Uma skill nunca precisa disso. Se pedir, pare e leia antes. Erro cinco, criar uma skill para uma tarefa que só acontece uma vez. Skill é pro que se repete. O resto é só uma conversa. Regra de bolso.
+(04:51) Se você não consegue explicar a skill numa frase, ela ainda não está pronta. A skill pronta fica guardada na pasta de skills deste computador junto com as outras 29. Para usar é só abrir uma sessão nova e pedir. O Mus procura a skill pela descrição e segue as instruções dela. E se você usa o Mus no celular ou na web, o outro jeito continua valendo.
+(05:23) Colar o texto da skill no chat, como eu ensinei no vídeo anterior. O caminho é o mesmo dos vídeos anteriores. A diferença é que agora a skill é sua, foi você que escreveu. Então, vale a pena criar a sua própria skill? Vale, você transforma uma tarefa que repete toda semana num método que o Mus segue sozinho. O passo a passo e o arquivo completo da skill de hoje estão na descrição.
+(05:50) Copia, adapta pro seu trabalho e cria a sua. E me conta nos comentários qual skill criar primeiro. Se inscreve no canal e até o próximo vídeo.
