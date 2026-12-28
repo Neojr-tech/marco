@@ -1,0 +1,75 @@
+Esqueça o Claude! Crie animações no estilo dos vídeos do Ricks com o Muse AI (GRATUITO)
+https://youtu.be/2Znsiqkajkw?si=xu_eqyGzzQRRySrw
+10 de nov. de 2026
+
+https://drive.google.com/drive/folders/1Z7j5bJ59Qq-st8UzhoTUJQaFQaOL1HnT
+
+E se você pudesse criar vídeos de animação 3D com aparência profissional, como os do Ricky Clips, sem usar o Blender, softwares de animação caros ou passar horas editando no After Effects? Neste tutorial, mostrarei como usar o Muse AI para criar vídeos animados 3D virais GRATUITAMENTE, usando um poderoso fluxo de trabalho automatizado com IA. Muitos criadores usam ferramentas avançadas de IA, como o Claude Opus 5.5, para fluxos de trabalho de animação complexos, mas nem todos podem pagar uma assinatura de US$ 20 ou lidar com créditos de IA caros e limites de uso. É por isso que estou mostrando uma alternativa gratuita! Com o Muse AI, um arquivo de skill Cartoon Audio Short pronto para uso e um kit de animação, você pode gerar ideias para histórias, escrever roteiros envolventes, criar dublagens, planejar cenas de animação, renderizar personagens de desenho animado 3D, adicionar sincronização labial e produzir vídeos animados completos. E a melhor parte? Você não precisa saber usar o Blender nem ter experiência prévia em animação! 🎬 O QUE VOCÊ APRENDERÁ NESTE VÍDEO: ✅ Como instalar e usar a skill Cartoon Audio Short do Muse AI. ✅ Como fazer o upload da pasta ZIP do kit de animação. ✅ Como gerar ideias de histórias virais usando IA. ✅ Como escrever roteiros envolventes e de alta retenção. ✅ Como gerar locuções profissionais com IA usando o ElevenLabs. ✅ Como transformar locuções em cenas de desenho animado 3D. ✅ Como planejar automaticamente tomadas de animação e movimentos de câmera. ✅ Como renderizar quadros de animação de alta qualidade. ✅ Como combinar locuções, sincronização labial, música de fundo e efeitos sonoros. ✅ Como exportar seu vídeo MP4 finalizado para o YouTube Shorts, TikTok e Instagram Reels. 📦 BAIXE OS ARQUIVOS DE HABILIDADE E O KIT DE ANIMAÇÃO: Todos os arquivos de habilidade e ferramentas usados ​​neste tutorial estarão disponíveis aqui: 👉 Confira os links na descrição do vídeo. 🛠️ FERRAMENTAS DE IA USADAS NESTE TUTORIAL: Muse AI, Claude Opus 5.5 (comparação), ElevenLabs AI Voice Generator, Three.js Playwright, Ferramentas de Mixagem de Áudio em Python 🔥 QUEM DEVE ASSISTIR A ESTE VÍDEO? Iniciantes interessados ​​em animação com IA. Criadores de vídeos curtos para o YouTube. Proprietários de canais anônimos no YouTube. Criadores de conteúdo com IA. Pessoas interessadas em vídeos virais de desenhos animados em 3D. Qualquer pessoa que queira criar vídeos de histórias animadas sem o Blender. Criadores que buscam ferramentas gratuitas de geração de vídeos com IA. Se você está procurando uma maneira de criar vídeos animados virais sem softwares caros, este tutorial é para você! 👍 CURTA este vídeo se o achou útil. 💬 COMENTE MUSE AI se você está animado para experimentar este fluxo de trabalho. 🔔 INSCREVA-SE para mais ferramentas gratuitas de IA, tutoriais de automação com IA, estratégias de crescimento no YouTube e dicas incríveis de criação de conteúdo com IA. 🔍 PALAVRAS-CHAVE DE SEO: Tutorial do Muse AI, animação com Muse AI, Muse AI grátis, gerador de vídeos com Muse AI, como usar o Muse AI, Claude Opus 5.5, alternativa ao Claude AI, gerador de animação com IA grátis, tutorial de animação com IA, animação de desenho animado 3D, vídeos virais de animação 3D, gerador de vídeos de desenho animado com IA, vídeos animados com IA, criador de animação de desenho animado, vídeos de storytelling com IAVídeos virais de animação 3D no YouTube, automação de vídeos curtos no YouTube, canal do YouTube sem rosto, criação de vídeos com IA, ferramentas de IA gratuitas, animação 3D sem Blender, animação com IA sem Blender, dublagem com ElevenLabs, criação automatizada de vídeos, curtas de animação com IA, estilo de animação Ricky Clips, texto para animação, criação de conteúdo com IA. Crie vídeos virais de animação 3D usando o Muse AI gratuitamente. Aprenda a criar curtas de animação automatizados sem o Blender ou softwares caros. Este tutorial oferece um fluxo de trabalho completo para criadores que desejam produzir conteúdo de animação de alta qualidade. Você aprenderá a gerar ideias originais para histórias, escrever roteiros envolventes e usar o ElevenLabs para dublagens profissionais. Seguindo este processo, você poderá renderizar personagens de desenho animado em 3D e planejar cenas automaticamente, tornando-o uma escolha ideal para proprietários de canais do YouTube sem rosto ou para iniciantes em animação. Eu o guiarei na instalação dos arquivos de habilidades necessários e no uso de um kit de animação para gerenciar sincronização labial, movimentos de câmera e mixagem de áudio. Seja para vídeos curtos no YouTube ou para histórias mais longas, este método permite exportar arquivos MP4 finalizados sem a necessidade de ferramentas de edição complexas como o After Effects. Este gerador de animações com IA gratuito foi projetado para otimizar seu processo de produção do início ao fim. LINK PARA HABILIDADES:
+
+
+Transcrição
+
+Capítulo 1: Introduction to Muse AI
+0:000 segundoO Muse AI agora consegue criar um vídeo completo usando habilidades. E não estou reclamando.
+0:044 segundosImagine dar uma ideia [música] para uma IA e vê-la transformar essa ideia em um videoclipe completo. Bem, existe um canal chamado Ricky Clips e, honestamente, os números deles são impressionantes.
+0:1313 segundossão absolutamente insanos. O vídeo mais popular deles ultrapassou 31 milhões de visualizações. O segundo vídeo mais popular tem mais de 16 milhões de visualizações. Até mesmo o
+0:2222 segundosOs vídeos mais recentes estão atraindo milhões de visualizações. Um deles chegou a ultrapassar 14 milhões de visualizações em apenas um dia. De acordo com o VidIQ, isso...
+0:3030 segundosO canal gera uma receita mensal de US$ 17.000. Mas o que torna isso ainda mais interessante é o estilo de animação desses vídeos, que lembra algo...
+0:3939 segundoscriados usando o Blender ou softwares profissionais caros. Se você quiser criar vídeos como esses, você precisaria
+0:4545 segundosNormalmente, são necessárias ferramentas de IA poderosas e um fluxo de trabalho de animação bem organizado. Muitas pessoas estão recorrendo ao Claude Opus 5.5 para
+0:5353 segundoslidar com esse tipo de trabalho. Mas há um problema. [música] Nem todo mundo pode pagar assinaturas, especialmente quando os créditos e os limites de uso podem se tornar um problema.
+1:011 minuto e 1 segundoproblema. E se eu lhe dissesse que existe uma alternativa totalmente gratuita disponível?
+1:071 minuto e 7 segundosSem softwares de animação caros, sem Blender e sem horas a fio lutando com o Cap Cut ou o After Effects. O Muse AI cuida da maior parte do trabalho.
+1:151 minuto e 15 segundostrabalho. E acredite, quando você vir o resultado final, provavelmente pensará que passei horas animando tudo manualmente, mas absolutamente não. Isso é
+1:231 minuto e 23 segundosPor que decidi juntar tudo em um sistema simples. Hoje, [música] vou mostrar exatamente como.
+1:291 minuto e 29 segundosFunciona passo a passo. Antes de começarmos, há uma coisa importante que você precisa. Eu já preparei um arquivo de áudio curto de desenho animado pronto para uso. Eu tenho
+Capítulo 2: Preparando o projeto
+1:381 minuto e 38 segundostambém preparou sua pasta completa de kit de animação [música]. Os links para o arquivo de habilidade e todas as ferramentas que usei estarão disponíveis abaixo. Primeiro, abra o Google,
+1:451 minuto e 45 segundosProcure por Museai e faça login. Depois de entrar, navegue até o painel de bate-papo do Museai AAI para começar. Agora,
+1:531 minuto e 53 segundosFaça o upload do seu arquivo de áudio curto de desenho animado preparado junto com a pasta completa do kit.zip. Em seguida, envie ambos os arquivos para
+2:002 minutosMuseAI. O Muse AAI perguntará automaticamente a primeira pergunta importante: de onde estamos partindo? Isso determina como será o seu processo de criação de animação.
+2:092 minutos e 9 segundoscomeça. Será perguntado se você já tem um arquivo de áudio preparado ou se deseja começar do zero.
+2:162 minutos e 16 segundosComece do zero. Se você não tiver nada preparado, basta selecionar a opção "Preciso de ideias e roteiro".
+2:232 minutos e 23 segundosContinue com o processo. Agora vem a parte mais interessante. A Muse AI apresentará 10 ideias de histórias originais e instigantes.
+Capítulo 3: Geração da história e do roteiro
+2:322 minutos e 32 segundosAs histórias são elaboradas para captar a atenção, criar suspense e despertar a curiosidade dos espectadores, fazendo com que continuem assistindo.
+2:382 minutos e 38 segundosPara o nosso exemplo, selecionamos uma história histórica incrível chamada "O Navio de Guerra que Afundou em Sua Primeira Viagem". Depois de escolher
+2:462 minutos e 46 segundosSe você tiver sua ideia de história preferida, basta enviá-la para a Muse Aai. Ela começará a preparar seu roteiro de narração automaticamente. Se preferir algo mais longo, você pode usar o Muse Aai.
+2:542 minutos e 54 segundosPara vídeos, informe à Muse Aai a duração desejada. No entanto, para este tutorial, manterei a duração original inalterada.
+3:023 minutos e 2 segundosA história começou com uma introdução cativante. Mantém o mistério e o suspense do início ao fim. [música] Tudo é cuidadosamente elaborado.
+3:093 minutos e 9 segundosEstruturado para manter a atenção do espectador, despertar a curiosidade e fazê-lo assistir até o último segundo. Agora que seu roteiro está pronto, é hora de criar a narração.
+Capítulo 4: Criação de locução profissional
+3:193 minutos e 19 segundosPara isso, usaremos o 11 Labs para criar uma narração profissional. Copie todo o seu roteiro e acesse o 11 Labs. Escolha
+3:273 minutos e 27 segundosUma voz de narrador profunda, envolvente e expressiva que combine com seu estilo de contar histórias. Gere o áudio.
+3:343 minutos e 34 segundosE ouça atentamente o resultado. Certifique-se de que a narração soe natural.
+3:393 minutos e 39 segundosA Suécia construiu o navio de guerra mais poderoso do Báltico e afundou 1300 navios em 1628.
+3:463 minutos e 46 segundosEm Estocolmo. O rei Gustavo encomendou o Vasa com 64 canhões de bronze. A Suécia construiu o navio de guerra mais poderoso. Em 1628, precisaremos
+3:553 minutos e 55 segundospara o processo de animação. Agora, volte ao Muse AI e carregue o arquivo MP3 da sua nova narração gerada.
+Capítulo 5: Planejamento e revisão do storyboard
+4:044 minutos e 4 segundoso texto original do roteiro que você preparou anteriormente. O Muse AI analisará imediatamente a forma de onda do seu áudio e usará a sincronização da narração [música] para
+4:124 minutos e 12 segundosPlaneja automaticamente as cenas de animação e os movimentos de câmera. Por exemplo, em nosso projeto, a narração foi exatamente
+4:194 minutos e 19 segundos43 segundos de duração. [música] Com base nisso, a IA Muse planejou tudo automaticamente. Ela gerou exatamente 10
+4:264 minutos e 26 segundos[música] animações com um total de 1.312 quadros. [música] Todo o processo foi planejado automaticamente.
+4:344 minutos e 34 segundossem exigir qualquer intervenção manual de nossa parte. No entanto, a Muse AI identificou um pequeno problema com um dos
+4:414 minutos e 41 segundosas tomadas. Eu simplesmente pedi para corrigir a tomada ruim antes de prosseguir. Em seguida, criou um novo storyboard mostrando o
+4:484 minutos e 48 segundosA cena foi corrigida. Depois disso, pediram que eu revisasse o storyboard atualizado e desse minha aprovação. Assim que você aprovasse, eu aprovaria.
+4:554 minutos e 55 segundosO storyboard, [música] Muse AI começa a gerar todos os quadros da animação. Lembre-se que esta etapa pode demorar um pouco, pois o sistema está renderizando.
+Capítulo 6: Renderizando a animação final
+5:035 minutos e 3 segundosMais de 1.000 quadros em alta definição usando sua CPU, então você precisará de um pouco de paciência enquanto tudo é renderizado. Isso inclui a animação da sua voz.
+5:115 minutos e 11 segundospersonagens de desenho animado automaticamente. E, assim que tudo estiver concluído, o MuseAI entrega seu vídeo MP4 final, pronto para você visualizar e baixar diretamente para o seu dispositivo.
+5:195 minutos e 19 segundosseu dispositivo. Agora, dê uma olhada no resultado final.
+5:215 minutos e 21 segundosA Suécia construiu o navio de guerra mais poderoso do Báltico, e ele afundou após 300 metros.
+5:285 minutos e 28 segundosEm 1628, em Estocolmo, o rei Gustavo encomendou o Vasa, equipado com 64 canhões de bronze e ouro.
+5:355 minutos e 35 segundosem todo lugar. Antes de zarpar, 30 marinheiros correram de um lado para o outro para testá-la. Depois de três corridas, ela estava rolando.
+5:425 minutos e 42 segundosAté então, eles tiveram que parar. Mas ela navegou mesmo assim. E então uma rajada atingiu suas velas. Mas quando ela se inclinou, o mar veio
+5:505 minutos e 50 segundosentrou por suas aberturas de canhão. Veja bem, ela era como uma canoa carregada de canhões. Ela afundou em 20 minutos.
+5:585 minutos e 58 segundosNa frente de todos. 333 anos depois, eles a ressuscitaram. Agora ela é o museu mais visitado da Suécia. Como você pode ver, isso
+Capítulo 7: Resultados finais e conclusão
+6:076 minutos e 7 segundosO vídeo não tem marca d'água, então está pronto para publicação. Baixe seu vídeo finalizado, pronto para upload. Uma observação importante.
+6:146 minutos e 14 segundosLembre-se que, dependendo da duração do seu vídeo, o Muse AI pode fornecer um link para uma pasta contendo seus arquivos.
+6:216 minutos e 21 segundosVídeo finalizado. Pense bem: criamos um vídeo de animação completo com personagens de desenho animado, várias cenas, movimentos de câmera [música] e narração profissional.
+6:316 minutos e 31 segundosE conseguimos tudo usando apenas um arquivo de habilidade simples e o Muse AI. Sem Blender, sem softwares de animação caros.
+6:386 minutos e 38 segundosou edição manual complicada. A melhor parte é que [música] todo esse fluxo de trabalho pode ser concluído gratuitamente usando
+6:466 minutos e 46 segundosAs ferramentas demonstradas ao longo deste tutorial. Se você achou este tutorial útil, clique no botão "Gostei", inscreva-se no canal e ative as notificações.
+6:546 minutos e 54 segundosReceba notificações para mais tutoriais incríveis de IA. Muito obrigado por assistir. Espero que tenha gostado deste tutorial.
+7:017 minutos e 1 segundoE nos vemos na próxima!
